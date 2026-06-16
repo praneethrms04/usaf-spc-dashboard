@@ -15,29 +15,71 @@
   display: block;
 }
 
-.select-control select {
+/* Trigger button (the closed dropdown) */
+.select-trigger {
   width: 100%;
-  appearance: none;
-  -webkit-appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   background: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: 8px;
-  padding: 8px 30px 8px 11px;
+  padding: 8px 11px;
   font-size: 13px;
   color: var(--text);
+  text-align: left;
   cursor: pointer;
 }
-.select-control select:focus {
+.select-trigger:focus-visible {
   outline: none;
   border-color: var(--primary);
   box-shadow: 0 0 0 3px var(--primary-soft);
 }
 
+.select-value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .select-chevron {
-  position: absolute;
-  right: 9px;
-  top: 50%;
-  transform: translateY(-50%);
+  flex: 0 0 auto;
   color: var(--text-faint);
-  pointer-events: none;
+}
+
+/* Open option list */
+.select-options {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  max-height: 240px;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.16);
+}
+
+.select-option {
+  padding: 7px 10px;
+  font-size: 13px;
+  color: var(--text);
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* Highlighted via hover or keyboard navigation */
+.select-option.is-active {
+  background: var(--surface-alt);
+}
+.select-option.is-selected {
+  color: var(--primary);
+  font-weight: 600;
+}
+.select-option.is-selected.is-active {
+  background: var(--primary-soft);
 }
