@@ -1,0 +1,32 @@
+/* Relies on a `tone-*` class (defined in FiltersDrawer.css) to set --tone. */
+.flag-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--tone, #ccc);
+  border-radius: var(--radius-sm);
+  padding: 10px 13px;
+  background: var(--surface);
+}
+.flag-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+.flag-icon {
+  color: var(--tone, var(--text-muted));
+}
+.flag-count {
+  min-width: 26px;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--tone, var(--text));
+  background: var(--tone-bg, var(--surface-alt));
+  border-radius: 12px;
+  padding: 2px 8px;
+}

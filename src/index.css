@@ -1,0 +1,94 @@
+/* ---------- Reset & design tokens ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Brand / surfaces */
+  --sidebar-top: #0b1b3f;
+  --sidebar-bottom: #1a1444;
+  --app-bg: #eef1f6;
+  --surface: #ffffff;
+  --surface-alt: #f7f9fc;
+
+  /* Text */
+  --text: #1f2937;
+  --text-muted: #6b7280;
+  --text-faint: #9aa3b2;
+
+  /* Accents */
+  --primary: #1d4ed8;
+  --primary-soft: #e8efff;
+  --link: #2563eb;
+  --border: #e6e9f0;
+  --border-strong: #d4dae6;
+
+  /* Status / tones */
+  --tone-blue: #2563eb;
+  --tone-blue-bg: #e7efff;
+  --tone-amber: #b7791f;
+  --tone-amber-bg: #fdf3da;
+  --tone-purple: #7c3aed;
+  --tone-purple-bg: #f0e9ff;
+  --tone-pink: #d6336c;
+  --tone-pink-bg: #fde8f0;
+  --tone-green: #1f9d57;
+  --tone-green-bg: #e3f7ec;
+  --tone-teal: #0f9b8e;
+  --tone-teal-bg: #ddf5f1;
+  --tone-red: #dc2626;
+  --tone-red-bg: #fde7e7;
+  --tone-orange: #ea7317;
+  --tone-orange-bg: #fdeedd;
+
+  --radius: 10px;
+  --radius-sm: 7px;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 16px rgba(16, 24, 40, 0.06);
+  --shadow-drawer: -12px 0 40px rgba(16, 24, 40, 0.18);
+
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--app-bg);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Thin custom scrollbars to match the dense data UI */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5ccda;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aab3c5;
+  background-clip: content-box;
+}

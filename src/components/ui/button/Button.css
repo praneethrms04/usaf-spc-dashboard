@@ -1,0 +1,32 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 22px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.btn-primary {
+  background: var(--primary);
+}
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-teal {
+  background: #0f766e;
+}
+.btn-teal:hover {
+  background: #0c5f59;
+}
+
+.btn-green {
+  background: #1f9d57;
+}
+.btn-green:hover {
+  background: #1b8a4c;
+}

@@ -1,0 +1,22 @@
+/* Relies on a `tone-*` class (defined in FiltersDrawer.css) to set --tone. */
+.stat-card {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--tone, #ccc);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--surface);
+}
+.stat-count {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--tone, var(--text));
+}
+.stat-label {
+  font-size: 11px;
+  color: var(--tone, var(--text-muted));
+  font-weight: 600;
+  line-height: 1.3;
+}

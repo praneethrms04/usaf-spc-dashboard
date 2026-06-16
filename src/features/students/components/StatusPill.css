@@ -1,0 +1,26 @@
+.status-pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+.status-pill.tone-pink {
+  color: var(--tone-pink);
+  background: var(--tone-pink-bg);
+}
+.status-pill.tone-amber {
+  color: var(--tone-amber);
+  background: var(--tone-amber-bg);
+}
+.status-pill.tone-blue {
+  color: var(--tone-blue);
+  background: var(--tone-blue-bg);
+}
+.status-pill.tone-purple {
+  color: var(--tone-purple);
+  background: var(--tone-purple-bg);
+}
